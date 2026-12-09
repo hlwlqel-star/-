@@ -1,0 +1,2 @@
+const {call}=require('../../utils/api');
+Page({data:{stats:{total:0,occupied:0,available:0},seats:[],newSeat:''},onShow(){this.load()},async load(){try{const r=await call('adminList');if(r.ok)this.setData({stats:r.stats,seats:r.data})}catch(e){}},inputSeat(e){this.setData({newSeat:e.detail.value})},async addSeat(){if(!this.data.newSeat.trim())return wx.showToast({title:'请输入座位编号',icon:'none'});const r=await call('adminAddSeat',{number:this.data.newSeat});wx.showToast({title:r.message,icon:'none'});if(r.ok){this.setData({newSeat:''});this.load()}}});

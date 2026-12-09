@@ -1,0 +1,1 @@
+Page({data:{available:38,occupied:62},onShow(){this.loadStats()},async loadStats(){try{const r=await wx.cloud.callFunction({name:'seatAction',data:{action:'stats'}});if(r.result?.ok)this.setData(r.result.data)}catch(e){}},goSeats(){wx.switchTab({url:'/pages/seats/seats'})},goRecords(){wx.switchTab({url:'/pages/records/records'})}});

@@ -1,0 +1,1 @@
+{"triggers":[{"name":"releaseEveryMinute","type":"timer","config":"0 */1 * * * * *"}]}

@@ -1,0 +1,2 @@
+const cloud=require('wx-server-sdk');cloud.init({env:cloud.DYNAMIC_CURRENT_ENV});const db=cloud.database();
+exports.main=async()=>{const {OPENID}=cloud.getWXContext();const q=await db.collection('users').where({openid:OPENID}).limit(1).get();if(q.data.length)return{user:q.data[0]};const user={openid:OPENID,role:'student',credit:100,violationCount:0,createdAt:db.serverDate()};const r=await db.collection('users').add({data:user});return{user:{...user,_id:r._id}}};

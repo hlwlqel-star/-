@@ -1,0 +1,7 @@
+{
+  "pages": ["pages/home/home", "pages/seats/seats", "pages/records/records", "pages/profile/profile", "pages/admin/admin"],
+  "window": { "navigationBarTitleText": "座无忧 · 图书馆", "navigationBarBackgroundColor": "#f6f8f5", "navigationBarTextStyle": "black", "backgroundColor": "#f6f8f5" },
+  "tabBar": { "color": "#89938b", "selectedColor": "#187b60", "backgroundColor": "#ffffff", "borderStyle": "white", "list": [ { "pagePath": "pages/home/home", "text": "首页" }, { "pagePath": "pages/seats/seats", "text": "选座" }, { "pagePath": "pages/records/records", "text": "预约" }, { "pagePath": "pages/profile/profile", "text": "我的" } ] },
+  "style": "v2", "sitemapLocation": "sitemap.json", "permission": { "scope.userLocation": { "desc": "用于展示图书馆位置" } }
+}
+

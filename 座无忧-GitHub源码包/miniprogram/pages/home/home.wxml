@@ -1,0 +1,6 @@
+<view class="page">
+  <view class="hero"><view class="eyebrow">CAMPUS LIBRARY · TODAY</view><view class="title">给专注，留一个位置。</view><view class="sub">安静入座，让每一分钟都有回响。</view><view class="hero-foot"><text>开放至 22:00</text><text>一人一座 · 有序自习</text></view></view>
+  <view class="card stats"><view><text class="num">{{available}}</text><text class="muted"> 可预约</text></view><view class="divider"></view><view><text class="num">{{occupied}}</text><text class="muted"> 使用中</text></view><view class="link" bindtap="goSeats">查看座位 ›</view></view>
+  <view class="section-title">快捷服务</view><view class="grid"><view class="card shortcut" bindtap="goSeats"><view class="icon green">⌕</view><text>查找座位</text><text class="muted">实时查看楼层空位</text></view><view class="card shortcut" bindtap="goRecords"><view class="icon amber">◷</view><text>我的预约</text><text class="muted">签到与临时离座</text></view></view>
+  <view class="card notice"><view class="row"><text class="section-title">使用须知</text><text class="pill">文明自习</text></view><view class="tip">预约后请在 15 分钟内到馆扫码签到，未签到将自动释放座位。</view><view class="tip">临时离座最多 30 分钟，超时系统自动回收并记录违约。</view></view>
+</view>
